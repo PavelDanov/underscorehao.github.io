@@ -1,33 +1,45 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Life on Pavel Danov / 亶保罗</title>
-    <link>https://paveldanov.net/tags/life/</link>
-    <description>Recent content in Life on Pavel Danov / 亶保罗</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Mon, 25 Nov 2024 23:19:45 +0000</lastBuildDate>
-    <atom:link href="https://paveldanov.net/tags/life/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Key to Doing</title>
-      <link>https://paveldanov.net/notes/key-to-doing/</link>
-      <pubDate>Mon, 25 Nov 2024 23:19:45 +0000</pubDate>
-      <guid>https://paveldanov.net/notes/key-to-doing/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;看到和做到是两回事，&lt;/p&gt;&#xA;&lt;p&gt;说到和做到是两回事。&lt;/p&gt;&#xA;&lt;p&gt;理解和做到，仍旧是两回事。&lt;/p&gt;&#xA;&lt;p&gt;不要把它们混为一谈。&lt;/p&gt;&#xA;&lt;p&gt;这是做到的关键。&lt;/p&gt;&#xA;&lt;p&gt;&amp;ndash; Unknown author&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;my-translation&#34;&gt;My translation&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Seeing and doing are two different things.&lt;/p&gt;&#xA;&lt;p&gt;Saying and doing are two different things.&lt;/p&gt;&#xA;&lt;p&gt;Understanding and doing are yet two different things.&lt;/p&gt;&#xA;&lt;p&gt;Don&amp;rsquo;t confuse them.&lt;/p&gt;&#xA;&lt;p&gt;This is the key to doing.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;hr&gt;</description>
-    </item>
-    <item>
-      <title>Focus</title>
-      <link>https://paveldanov.net/notes/focus/</link>
-      <pubDate>Wed, 20 Nov 2024 21:55:06 +0000</pubDate>
-      <guid>https://paveldanov.net/notes/focus/</guid>
-      <description>&lt;p&gt;Do something only for 1 minute, focusing as hard as you can.&lt;/p&gt;&#xA;&lt;p&gt;Then take a break.&lt;/p&gt;&#xA;&lt;p&gt;Then try for 2 minutes.&lt;/p&gt;&#xA;&lt;p&gt;Then take a break.&lt;/p&gt;&#xA;&lt;p&gt;Repeat until you can focus for a long time!&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Back to University</title>
-      <link>https://paveldanov.net/2024/11/back-to-university/</link>
-      <pubDate>Thu, 14 Nov 2024 20:49:31 +0000</pubDate>
-      <guid>https://paveldanov.net/2024/11/back-to-university/</guid>
-      <description>&lt;p&gt;I haven&amp;rsquo;t written here for quite a while. Writing again feels like a way to mark this new beginning, to chronicle what it’s like returning to a structured path after so many years. In my time of absence, I began countless drafts, but none felt quite right to publish. The past few years have been a storm of global crises, career shifts, and personal battles that left me questoning my direction. I switched jobs twice, only to leave them both and go towards the contracting route. It was a time of intense internal work, a sort of 内功 (nèigōng), or &lt;em&gt;&amp;lsquo;internal skill/strength&amp;rsquo;&lt;/em&gt; as it&amp;rsquo;s called in Chinese martial arts.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Life on Pavel Danov / 亶保罗</title>
+		<link>https://paveldanov.net/tags/life/</link>
+		<description>Recent content in Life on Pavel Danov / 亶保罗</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 10:05:56 +0100</lastBuildDate>
+		
+			<atom:link href="https://paveldanov.net/tags/life/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Having Access to J.A.R.V.I.S. Does Not Suddenly Make You Tony Stark</title>
+				<link>https://paveldanov.net/programmers-limbo/having-access-to-jarvis-does-not-make-you-tony-stark/</link>
+				<pubDate>Fri, 18 Dec 2026 10:05:56 +0100</pubDate>
+				<guid>https://paveldanov.net/programmers-limbo/having-access-to-jarvis-does-not-make-you-tony-stark/</guid>
+				<description>&lt;p&gt;If you could somehow jump through the extra-dimensional space-time continuum and find yourself to be a young programmer again today at the start of your career, what advice would you give yourself?&lt;/p&gt;&#xA;&lt;p&gt;There&amp;rsquo;s a lot that can be said around &amp;ldquo;AI&amp;rdquo;&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. To me it seems clear that no matter what happens with these frontier labs and companies, the technology is here to stay. Whether it keeps improving is another matter, but more on that later.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Key to Doing</title>
+				<link>https://paveldanov.net/notes/key-to-doing/</link>
+				<pubDate>Mon, 25 Nov 2024 23:19:45 +0000</pubDate>
+				<guid>https://paveldanov.net/notes/key-to-doing/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;看到和做到是两回事，&lt;/p&gt;&#xA;&lt;p&gt;说到和做到是两回事。&lt;/p&gt;&#xA;&lt;p&gt;理解和做到，仍旧是两回事。&lt;/p&gt;&#xA;&lt;p&gt;不要把它们混为一谈。&lt;/p&gt;&#xA;&lt;p&gt;这是做到的关键。&lt;/p&gt;&#xA;&lt;p&gt;&amp;ndash; Unknown author&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;my-translation&#34;&gt;My translation&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Seeing and doing are two different things.&lt;/p&gt;&#xA;&lt;p&gt;Saying and doing are two different things.&lt;/p&gt;&#xA;&lt;p&gt;Understanding and doing are yet two different things.&lt;/p&gt;&#xA;&lt;p&gt;Don&amp;rsquo;t confuse them.&lt;/p&gt;&#xA;&lt;p&gt;This is the key to doing.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;hr&gt;</description>
+			</item>
+			<item>
+				<title>Focus</title>
+				<link>https://paveldanov.net/notes/focus/</link>
+				<pubDate>Wed, 20 Nov 2024 21:55:06 +0000</pubDate>
+				<guid>https://paveldanov.net/notes/focus/</guid>
+				<description>&lt;p&gt;Do something only for 1 minute, focusing as hard as you can.&lt;/p&gt;&#xA;&lt;p&gt;Then take a break.&lt;/p&gt;&#xA;&lt;p&gt;Then try for 2 minutes.&lt;/p&gt;&#xA;&lt;p&gt;Then take a break.&lt;/p&gt;&#xA;&lt;p&gt;Repeat until you can focus for a long time!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Back to University</title>
+				<link>https://paveldanov.net/2024/11/back-to-university/</link>
+				<pubDate>Thu, 14 Nov 2024 20:49:31 +0000</pubDate>
+				<guid>https://paveldanov.net/2024/11/back-to-university/</guid>
+				<description>&lt;p&gt;I haven&amp;rsquo;t written here for quite a while. Writing again feels like a way to mark this new beginning, to chronicle what it’s like returning to a structured path after so many years. In my time of absence, I began countless drafts, but none felt quite right to publish. The past few years have been a storm of global crises, career shifts, and personal battles that left me questoning my direction. I switched jobs twice, only to leave them both and go towards the contracting route. It was a time of intense internal work, a sort of 内功 (nèigōng), or &lt;em&gt;&amp;lsquo;internal skill/strength&amp;rsquo;&lt;/em&gt; as it&amp;rsquo;s called in Chinese martial arts.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

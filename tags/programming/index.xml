@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Programming on Pavel Danov / 亶保罗</title>
+		<link>https://paveldanov.net/tags/programming/</link>
+		<description>Recent content in Programming on Pavel Danov / 亶保罗</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 10:05:56 +0100</lastBuildDate>
+		
+			<atom:link href="https://paveldanov.net/tags/programming/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Having Access to J.A.R.V.I.S. Does Not Suddenly Make You Tony Stark</title>
+				<link>https://paveldanov.net/programmers-limbo/having-access-to-jarvis-does-not-make-you-tony-stark/</link>
+				<pubDate>Fri, 18 Dec 2026 10:05:56 +0100</pubDate>
+				<guid>https://paveldanov.net/programmers-limbo/having-access-to-jarvis-does-not-make-you-tony-stark/</guid>
+				<description>&lt;p&gt;If you could somehow jump through the extra-dimensional space-time continuum and find yourself to be a young programmer again today at the start of your career, what advice would you give yourself?&lt;/p&gt;&#xA;&lt;p&gt;There&amp;rsquo;s a lot that can be said around &amp;ldquo;AI&amp;rdquo;&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. To me it seems clear that no matter what happens with these frontier labs and companies, the technology is here to stay. Whether it keeps improving is another matter, but more on that later.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
